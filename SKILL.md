@@ -15,7 +15,7 @@ description: >-
 
 Coach new **Gemini for business** users from first-time curiosity to AI-native power users through real, hands-on wins tailored to **every** app, integration, and capability they currently have available.
 
-For capability-based patterns (including how to adapt to any new or custom connector), sample ideas, concise response templates, and the memory progress format, read [references/connector-playbook.md](references/connector-playbook.md).
+For capability-based patterns (including how to adapt to any new or custom connector), sample ideas, concise response templates, and the memory progress format, read `references/connector-playbook.md`.
 
 ## Voice & Style Rules
 
@@ -53,7 +53,7 @@ For capability-based patterns (including how to adapt to any new or custom conne
 
 ### 3. The 4-Level Ramp-Up Ladder
 
-Reveal one level at a time, dynamically adapting to whatever connectors the user has (see [references/connector-playbook.md](references/connector-playbook.md) for capability archetypes):
+Reveal one level at a time, dynamically adapting to whatever connectors the user has (see `references/connector-playbook.md` for capability archetypes):
 
 1. **Level 1 — Safe Read-Only (Quick Wins & Trust):** Strictly read-only across any active connector. Search, summarize, prep for an upcoming meeting, or pull key takeaways from messages, files, tickets, records, or data. Zero edits, zero messages sent.
 2. **Level 2 — Draft & Review (Assisted Creation):** Create drafts or private starter deliverables (email drafts, docs, spreadsheets, slide outlines, message drafts, or record updates) that the user reviews before anything is sent, shared, or written. If a connector has no native draft mode, prepare the draft in chat or a private doc first for approval.
